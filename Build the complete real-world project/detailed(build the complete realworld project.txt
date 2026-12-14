@@ -1,0 +1,8 @@
+Packages :
+pip install -U crewai crewai-tools streamlit python-dotenv
+
+Step 2 – Create app.py
+
+Step 3 – Run the application
+streamlit run app.py
+
